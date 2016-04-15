@@ -1,19 +1,15 @@
-![Team Mascot](/wp-content/uploads/sites/10/2016/02/HealthNut-01-e1458920321206.png)
+![Team Mascot](http://www.tcnj.edu/~davise10/sms/HealthNut-01.png)
 
 
 ***
 
-![Project Timeline](/wp-content/uploads/sites/10/2016/02/Project-Timeline.png)
+![Project Timeline](http://www.tcnj.edu/~davise10/sms/Project%20Timeline.png)
 
 ***
 
-![Chatbot User Flow](/wp-content/uploads/sites/10/2016/02/healthnut_general_flow-e1458920425921.png)
+![Chatbot User Flow](http://www.tcnj.edu/~davise10/sms/healthnut_general_flow.png)
 
 ***
 
-![Alexa User Flow](/wp-content/uploads/sites/10/2016/02/Flow_1-e1458920391273.png)
-
-***
-
-![Mobile Application User Flow](/wp-content/uploads/sites/10/2016/04/Screen-Shot-2016-04-08-at-11.13.29-AM.png)
+![Alexa User Flow](http://www.tcnj.edu/~davise10/sms/Flow_1.png)
 
